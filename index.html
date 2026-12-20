@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<title>我的工具箱</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#f5f7fb;color:#1b1d21;font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif}
+#wrap{max-width:520px;margin:0 auto;padding:26px 16px 40px}
+h1{margin:0 0 4px;font-size:24px;letter-spacing:-.4px}
+.sub{color:#8b90a0;font-size:13px;margin-bottom:22px}
+a.card{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:18px 18px;margin-bottom:14px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(20,30,60,.05);transition:transform .12s ease}
+a.card:active{transform:scale(.985)}
+.ic{width:52px;height:52px;flex:0 0 52px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:26px}
+.ic.b{background:#eaf3ff}
+.ic.d{background:#fff2e0}
+.tx{flex:1;min-width:0}
+.tx b{display:block;font-size:17px;letter-spacing:-.2px}
+.tx span{display:block;color:#8b90a0;font-size:12.5px;margin-top:3px}
+.ar{color:#c3c8d6;font-size:20px}
+.foot{color:#a8adbb;font-size:12px;text-align:center;margin-top:26px;line-height:1.8}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>我的工具箱</h1>
+  <div class="sub">常用页面入口</div>
+
+  <a class="card" href="./badminton-helper/">
+    <div class="ic b">🏸</div>
+    <div class="tx"><b>羽毛球助手</b><span>球局 · 训练 · 课时 · 花费 · 接下来</span></div>
+    <div class="ar">›</div>
+  </a>
+
+  <a class="card" href="./deposit-helper/">
+    <div class="ic d">💰</div>
+    <div class="tx"><b>存款助手</b><span>总览 · 按银行/时间分布 · 收益估算 · 明细</span></div>
+    <div class="ar">›</div>
+  </a>
+
+  <div class="foot">每次更新数据后页面会自动同步</div>
+</div>
+</body>
+</html>
